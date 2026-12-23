@@ -1,0 +1,32 @@
+mdSimple License
+================
+
+Copyright (c) 2026 Michael Nilov.
+All rights reserved.
+
+mdSimple is provided as freeware.
+
+Permission is granted to use this software free of charge for personal,
+educational, and commercial purposes.
+
+The software may be redistributed free of charge only in its original, 
+unmodified distribution package, including this license.
+
+The following actions are prohibited:
+
+- Selling the software.
+- Distributing modified versions of the software.
+- Removing, altering, or hiding copyright notices.
+- Renaming the software and distributing it under another name.
+- Modifying and distributing the source code, if source code is provided.
+- Creating derivative works intended for redistribution.
+
+This software is provided "as is", without warranty of any kind, express
+or implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose, and noninfringement.
+
+In no event shall the author be liable for any claim, damages, or other
+liability arising from, out of, or in connection with the software or the
+use of the software.
+
+By installing or using this software, you agree to these terms.
